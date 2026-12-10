@@ -1,6 +1,9 @@
 import axios from "axios";
+import { API_BASE_URL } from "./config.js";
+
 const Api = axios.create({
-    baseURL: "http://jsonplaceholder.typicode.com",
-    timeout: 1000,
-})
+  baseURL: API_BASE_URL,
+  timeout: 60000,
+});
+
 export default Api;

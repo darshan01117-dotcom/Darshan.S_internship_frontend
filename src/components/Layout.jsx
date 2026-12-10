@@ -1,4 +1,4 @@
-import { CheckSquare2, House, ListTodo } from 'lucide-react'
+import { CheckSquare2, House, ListTodo, Sparkles, Users } from 'lucide-react'
 import { NavLink, Outlet } from 'react-router-dom'
 
 function Layout() {
@@ -21,6 +21,14 @@ function Layout() {
           <NavLink to="/tasks" className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`}>
             <ListTodo size={18} />
             <span>Tasks</span>
+          </NavLink>
+          <NavLink to="/students" className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`}>
+            <Users size={18} />
+            <span>Students</span>
+          </NavLink>
+          <NavLink to="/ai" className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`}>
+            <Sparkles size={18} />
+            <span>AI tools</span>
           </NavLink>
         </nav>
 

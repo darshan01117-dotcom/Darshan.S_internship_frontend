@@ -1,7 +1,6 @@
 import { AlertCircle, CheckCircle2, Circle, ListTodo, LoaderCircle, RefreshCw } from 'lucide-react'
 import { useEffect, useState } from 'react'
-
-const TASKS_URL = 'https://jsonplaceholder.typicode.com/todos'
+import { TASKS_API_URL } from '../config.js'
 
 function Tasks() {
   const [tasks, setTasks] = useState([])
@@ -17,7 +16,7 @@ function Tasks() {
       setError('')
 
       try {
-        const response = await fetch(TASKS_URL, { signal: controller.signal })
+        const response = await fetch(TASKS_API_URL, { signal: controller.signal })
         if (!response.ok) {
           throw new Error(`Could not load tasks (HTTP ${response.status}).`)
         }
